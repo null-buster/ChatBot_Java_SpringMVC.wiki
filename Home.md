@@ -40,3 +40,5 @@ ChatBot_Java_SpringMVC/src/main/resources/application.properties `.
 ## Backend:
 The backend of the application namely the `controller, model, repository, services` of various elements are stored in separate directories at the path `ChatBot_Java_SpringMVC/src/main/java/com/example/demo/`.
 
+## License:
+[MIT](https://github.com/null-buster/ChatBot_Java_SpringMVC/blob/master/LICENSE)
